@@ -1,0 +1,28 @@
+[project]
+name = "wzl-parser"
+version = "0.1.0"
+description = "Wildberries catalog parser with modern Streamlit UI"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "httpx>=0.27.2",
+  "pydantic>=2.9.2",
+  "pandas>=2.2.3",
+  "openpyxl>=3.1.5",
+  "streamlit>=1.41.1",
+  "tenacity>=9.0.0",
+  "playwright>=1.49.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.4"
+]
+
+[build-system]
+requires = ["setuptools>=69.5"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["wb_parser*"]
